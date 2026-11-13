@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+
+# Virtual environments
+cic-env/
+venv/
+.env/
+
+# Generated model files
+*.pkl
+*.joblib
+
+# Java compiled files
+*.class
+
+# IDE and OS files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Temporary files
+*.log
+*.tmp
